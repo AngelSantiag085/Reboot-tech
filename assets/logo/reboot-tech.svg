@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" role="img" aria-labelledby="title">
+<title id="title">REBOOT TECH</title>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20a5ff"/><stop offset="1" stop-color="#0066e8"/></linearGradient></defs>
+<!-- Símbolo geométrico RT: R angular blanca y T electrónica azul -->
+<path fill="#f4f7ff" d="M18 18h142l42 39-42 39H93l-48 52H9l54-61h61l29-30-29-27H48v27H18z"/>
+<path fill="url(#blue)" d="M180 18h156l-18 28h-52l-23 23v79h-30V57h-33z"/>
+<path d="M205 32h99l-8 12h-83l-10 10h-18l20-22zm30 26h16v14h-16zm-8 22h16v48h-16zm39-22h16v14h-16z" fill="#07101d"/>
+<path d="M226 39h66M243 65h55M243 65v60M299 65l-16 16" fill="none" stroke="#20a5ff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="226" cy="39" r="5" fill="#20a5ff"/><circle cx="292" cy="39" r="5" fill="#20a5ff"/><circle cx="243" cy="65" r="5" fill="#20a5ff"/>
+<text x="365" y="87" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="65" font-weight="800" letter-spacing="1">REBOOT</text>
+<text x="370" y="139" fill="#168bff" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="16">TECH</text>
+</svg>
