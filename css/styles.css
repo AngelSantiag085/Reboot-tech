@@ -541,41 +541,45 @@ a {
     font-size: 0.8rem;
 }
 
-/* Contenedor del carrusel */
-
+/* CONTENEDOR DEL CARRUSEL */
 .gallery-carousel {
     position: relative;
+    width: 100%;
     overflow: hidden;
-
     background: #080d18;
+    border-radius: 12px;
 }
 
-/* Pista que contiene las fotografías */
-
+/* FILA DE DIAPOSITIVAS */
 .carousel-track {
     display: flex;
     width: 100%;
-
-    transition: transform 0.6s ease;
+    transition: transform 0.5s ease;
 }
 
-/* Cada fotografía */
-
+/* CADA DIAPOSITIVA */
 .carousel-slide {
-    flex: 0 0 100%;
-    min-width: 0;
-
-    height: 340px;
     position: relative;
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    height: 380px;
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: #080d18;
 }
 
+/* FOTOGRAFÍAS */
 .carousel-slide img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
     object-position: center;
-    background: #080d18;
 }
 
 /* Degradado sobre la fotografía */
@@ -619,34 +623,39 @@ a {
 
 /* Flechas del carrusel */
 
-.carousel-btn {
+/* TEXTO SOBRE LA FOTOGRAFÍA */
+.carousel-caption {
     position: absolute;
-    z-index: 3;
-
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 43px;
-    height: 43px;
-
-    border-radius: 50%;
-    border: 1px solid #ffffff55;
-
-    background: #080d18bb;
-    color: white;
-
-    font-size: 1.6rem;
-
-    display: grid;
-    place-items: center;
-
-    cursor: pointer;
-    transition: 0.2s;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    padding: 35px 24px 20px;
+    background: linear-gradient(
+        transparent,
+        rgba(8, 13, 24, 0.95)
+    );
+    color: #fff;
+    box-sizing: border-box;
 }
 
-.carousel-btn:hover {
-    background: var(--blue);
-    border-color: var(--blue);
+.carousel-caption strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 17px;
+}
+
+.carousel-caption span {
+    font-size: 14px;
+    color: #d4dcec;
+}
+
+/* FLECHAS */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
 }
 
 .carousel-prev {
@@ -655,6 +664,43 @@ a {
 
 .carousel-next {
     right: 15px;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 600px) {
+
+    .carousel-slide {
+        height: 300px;
+        flex: 0 0 100%;
+        min-width: 100%;
+    }
+
+    .carousel-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+    }
+
+    .carousel-caption {
+        padding: 35px 16px 16px;
+    }
+
+    .carousel-caption strong {
+        font-size: 15px;
+    }
+
+    .carousel-caption span {
+        font-size: 12px;
+    }
+
+    .carousel-prev {
+        left: 10px;
+    }
+
+    .carousel-next {
+        right: 10px;
+    }
 }
 
 /* Indicadores inferiores */
